@@ -14,7 +14,7 @@ export default {
       },
       fontFamily: {
         sans: ['Nunito', 'sans-serif'],
-        heading: ['Fredoka One', 'cursive'],
+        heading: ['Arial', 'sans-serif'],
       }
     },
   },

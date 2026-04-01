@@ -6,7 +6,7 @@
   --color-accent: #6BCB77;
   --color-background: #F7F9FF;
   --font-sans: 'Nunito', sans-serif;
-  --font-heading: 'Fredoka One', cursive;
+  --font-heading: Arial, sans-serif;
 }
 
 @layer base {
@@ -28,6 +28,13 @@
   section {
     position: relative;
     overflow: hidden;
+    scroll-margin-top: 5rem; /* For standard screens */
+  }
+
+  @media (min-width: 768px) {
+    section {
+      scroll-margin-top: 8rem; /* For md and up to account for top bar + navbar */
+    }
   }
 }
 

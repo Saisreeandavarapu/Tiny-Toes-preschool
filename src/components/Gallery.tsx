@@ -36,7 +36,7 @@ const AnimatedEyes = ({ size = "md" }: { size?: "sm" | "md" | "lg" }) => {
   const pupilSize = size === "lg" ? "w-6 h-6" : size === "md" ? "w-4 h-4" : "w-3 h-3";
 
   return (
-    <div className="flex space-x-3 bg-white/30 p-4 md:p-6 rounded-full backdrop-blur-md">
+    <div className="flex space-x-3 bg-white/30 p-8   md:p-6 rounded-full backdrop-blur-md">
       {[1, 2].map(i => (
         <div key={i} className={`${eyeSize} bg-white rounded-full border-[3px] border-black relative flex items-center justify-center overflow-hidden`}>
           <motion.div
@@ -115,7 +115,7 @@ export const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   return (
-    <section id="gallery" className="relative py-16 md:py-24 w-full flex flex-col items-center justify-center bg-white overflow-hidden">
+    <section id="gallery" className="relative pt-20 pb-32 md:py-32 w-full flex flex-col items-center justify-center bg-white overflow-hidden">
 
       {/* Dynamic Background Doodles */}
       <div className="absolute inset-0 z-0 opacity-[0.05] pointer-events-none select-none">
@@ -160,7 +160,7 @@ export const Gallery = () => {
 
       {/* Main Responsive Container */}
       <div className="max-w-7xl mx-auto w-full relative z-10">
-        
+
         {/* DESKTOP GRID: Visible on md and up */}
         <div className="hidden md:grid grid-cols-2 lg:grid-cols-12 gap-6 md:gap-8 px-4 md:px-8">
           {galleryImages.map((img, idx) => (
@@ -184,7 +184,7 @@ export const Gallery = () => {
               >
                 <div className="relative aspect-[4/5] rounded-[2.5rem] overflow-hidden border-8 border-white shadow-2xl bg-white">
                   <img src={img.src} alt={img.title} className="w-full h-full object-cover" />
-                  
+
                   {/* Universal Yellow Eye Overlay for mobile */}
                   <div className="absolute inset-3 bg-yellow-400/85 rounded-[1.8rem] flex items-center justify-center opacity-0 hover:opacity-100 active:opacity-100 transition-all duration-500">
                     <AnimatedEyes size="md" />
@@ -201,7 +201,7 @@ export const Gallery = () => {
               </motion.div>
             ))}
           </div>
-          
+
           {/* Mobile Scroll Indicator */}
           <div className="flex justify-center space-x-2 mt-4">
             {galleryImages.slice(0, 5).map((_, i) => (

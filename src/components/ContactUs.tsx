@@ -11,7 +11,7 @@ export const ContactUs = () => {
   };
 
   return (
-    <section id="contact" className="relative min-h-screen w-full flex flex-col items-center bg-gray-50 px-4 py-16 md:py-24">
+    <section id="contact" className="relative min-h-screen w-full flex flex-col items-center bg-gray-50 px-4 pt-24 pb-16 md:py-32">
       <div className="max-w-7xl mx-auto w-full">
         
         <div className="text-center mb-16">
